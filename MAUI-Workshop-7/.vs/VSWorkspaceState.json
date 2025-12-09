@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\IIC",
+    "\\IIC\\Components",
+    "\\IIC\\Components\\Pages",
+    "\\IIC\\wwwroot",
+    "\\IIC\\wwwroot\\Images"
+  ],
+  "SelectedNode": "\\IIC\\Components\\Pages\\Home.razor",
+  "PreviewInSolutionExplorer": false
+}
